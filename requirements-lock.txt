@@ -109,7 +109,7 @@ cloudflare==5.10.0
     # via findmytakeover (pyproject.toml)
 crc32c==2.8
     # via oci
-cryptography==50.0.2
+cryptography==51.0.1
     # via
     #   azure-identity
     #   google-auth
