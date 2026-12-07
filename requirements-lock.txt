@@ -41,7 +41,7 @@ azure-mgmt-compute==39.0.0
     # via findmytakeover (pyproject.toml)
 azure-mgmt-containerinstance==11.0.0
     # via findmytakeover (pyproject.toml)
-azure-mgmt-containerregistry==15.0.0
+azure-mgmt-containerregistry==16.0.0
     # via findmytakeover (pyproject.toml)
 azure-mgmt-containerservice==41.9.0
     # via findmytakeover (pyproject.toml)
