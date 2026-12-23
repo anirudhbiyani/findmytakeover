@@ -72,7 +72,7 @@ azure-mgmt-network==33.2.0
     # via findmytakeover (pyproject.toml)
 azure-mgmt-redis==14.5.0
     # via findmytakeover (pyproject.toml)
-azure-mgmt-search==9.2.0
+azure-mgmt-search==10.0.0
     # via findmytakeover (pyproject.toml)
 azure-mgmt-sql==4.0.0
     # via findmytakeover (pyproject.toml)
