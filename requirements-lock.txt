@@ -43,7 +43,7 @@ azure-mgmt-containerinstance==11.0.0
     # via findmytakeover (pyproject.toml)
 azure-mgmt-containerregistry==15.0.0
     # via findmytakeover (pyproject.toml)
-azure-mgmt-containerservice==41.9.0
+azure-mgmt-containerservice==41.10.0
     # via findmytakeover (pyproject.toml)
 azure-mgmt-core==1.6.0
     # via
@@ -82,11 +82,11 @@ azure-mgmt-subscription==3.1.1
     # via findmytakeover (pyproject.toml)
 azure-mgmt-trafficmanager==2.0.0
     # via findmytakeover (pyproject.toml)
-azure-mgmt-web==11.0.1
+azure-mgmt-web==11.1.0
     # via findmytakeover (pyproject.toml)
-boto3==1.45.3
+boto3==1.45.8
     # via findmytakeover (pyproject.toml)
-botocore==1.45.3
+botocore==1.45.8
     # via
     #   boto3
     #   s3transfer
@@ -254,7 +254,7 @@ numpy==2.5.5
     # via pandas
 oauthlib==4.0.1
     # via requests-oauthlib
-oci==2.195.0
+oci==2.195.1
     # via findmytakeover (pyproject.toml)
 opentelemetry-api==1.46.2
     # via google-api-core
@@ -274,7 +274,7 @@ proto-plus==1.29.0
     #   google-cloud-functions
     #   google-cloud-resource-manager
     #   google-cloud-run
-protobuf==7.37.0
+protobuf==7.37.1
     # via
     #   google-api-core
     #   google-cloud-appengine-admin
@@ -326,7 +326,7 @@ requests==2.34.2
     #   requests-oauthlib
 requests-oauthlib==2.0.0
     # via msrest
-s3transfer==0.19.4
+s3transfer==0.19.5
     # via boto3
 six==1.17.0
     # via python-dateutil
